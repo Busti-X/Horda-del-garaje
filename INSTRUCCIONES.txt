@@ -1,0 +1,5 @@
+Horda del Garaje — paquete de distribución LAN
+
+El build web está en dist/. Para ejecutar una sala LAN desde el proyecto completo, se requieren Node.js 22+, pnpm 10 y dependencias instaladas; desde la raíz del proyecto: pnpm install; pnpm --dir server install; pnpm lan.
+
+Este ZIP incluye la guía LAN y los archivos fuente del servidor y módulos de juego requeridos. Si necesitas reconstruirlo, conserva la estructura de carpetas y sigue la guía. Puerto TCP por defecto: 2567. Solo redes locales de confianza; no publicar el servidor LAN directamente en Internet.

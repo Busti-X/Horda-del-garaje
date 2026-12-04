@@ -1,0 +1,23 @@
+{
+  "name": "horda-del-garaje-relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node relay_server.mjs",
+    "test": "node --test test/relay.test.mjs",
+    "lan": "tsx lan-server.ts",
+    "test:lan": "node test/lan.integration.mjs"
+  },
+  "dependencies": {
+    "colyseus": "0.18.12",
+    "ws": "^8.18.3"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@10.17.1",
+  "devDependencies": {
+    "tsx": "4.20.6"
+  }
+}

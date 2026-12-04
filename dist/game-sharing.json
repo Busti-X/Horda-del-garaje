@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "publicationOrigin": "https://garagehorde-qjlpytvk.manus.game",
+  "title": "Horda del Garaje",
+  "description": "Shooter cooperativo 3D de supervivencia por oleadas: de 1 a 4 empleados aguantan 13 minutos en el garaje de una tienda de muebles frente a una horda de robots grises.",
+  "defaultCaptions": {
+    "x": "13 minutos en el garaje de una tienda de muebles y una horda de robots entrando por el portón. Juega a Horda del Garaje en solitario o con hasta 4 empleados: sala privada con código, tienda entre oleadas y daño repartido a partes iguales.",
+    "facebook": "Horda del Garaje: sobrevive 13 minutos con hasta 4 amigos en el garaje de una tienda de muebles. Crea una sala privada, comparte el código y aguanta las oleadas de robots.",
+    "reddit": "Horda del Garaje es un shooter cooperativo 3D en el navegador: salas privadas de 1 a 4 jugadores, oleadas de 60 segundos, descansos de 25 para comprar mejoras y una partida que dura exactamente 13 minutos.",
+    "discord": "¿Te apuntas a aguantar el garaje? Horda del Garaje: 1 a 4 empleados, 13 minutos, oleadas de robots y mejoras entre tandas. Pásame el código de tu sala y entro."
+  },
+  "assets": {
+    "og": {
+      "digest": "sha256:8a266fbd192aab323514231b3eb2ba1e862d2933b6c1fc8b3f3c25db35d10f2d",
+      "path": "share/8a266fbd192aab323514231b3eb2ba1e862d2933b6c1fc8b3f3c25db35d10f2d.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 630,
+      "sizeBytes": 939632,
+      "sourcePath": "assets/share/og.png"
+    },
+    "favicon": {
+      "digest": "sha256:09fe35b15bbf6cf7479e6c8eded8cbde3ac7d3d93edc92d5b4f898e44fae14a9",
+      "path": "share/09fe35b15bbf6cf7479e6c8eded8cbde3ac7d3d93edc92d5b4f898e44fae14a9.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sizeBytes": 9924,
+      "sourcePath": "assets/share/favicon.png"
+    }
+  }
+}
